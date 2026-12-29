@@ -1,0 +1,8 @@
+{
+  "topic": "Vocabulary",
+  "setup": "Use a tiny local character model in evaluation mode with a fixed seed",
+  "exercise": "Collect distinct characters from banana",
+  "expect": "The vocabulary has three symbols",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
