@@ -1,0 +1,8 @@
+{
+  "topic": "Vocabulary",
+  "setup": "Use a tiny local character model in evaluation mode with a fixed seed",
+  "exercise": "Collect distinct characters from banana",
+  "expect": "The vocabulary has three symbols",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
