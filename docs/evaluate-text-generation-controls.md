@@ -11,3 +11,9 @@ Archive both settings beside their outputs. Compare several seeds before interpr
 With top-k set to one, inspect the first generated token for a prompt with a unique maximum score.
 
 The token should match the largest logit regardless of positive temperature.
+
+## Check output length
+
+Request a short continuation and count generated token IDs separately from the prompt.
+
+Account for any early stopping condition before reporting a length mismatch.
