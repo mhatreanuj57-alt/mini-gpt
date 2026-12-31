@@ -23,3 +23,9 @@ Account for any early stopping condition before reporting a length mismatch.
 Count repeated four-character spans in equal-length continuations from two checkpoints.
 
 Use identical sampling parameters to isolate training changes from decoding changes.
+
+## Compare prompt boundaries
+
+Generate from otherwise identical prompts ending with a space and a newline.
+
+Log the final input IDs. Character-level tokenization can distinguish those prompts even if the terminal hides whitespace.
