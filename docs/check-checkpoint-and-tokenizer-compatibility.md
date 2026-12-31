@@ -23,3 +23,9 @@ Record whether the tokenizer rejects or substitutes it. Verify it never selects 
 Compare the saved model configuration against the positional embedding length.
 
 Use a prompt spanning that boundary to confirm generation handles long context without invalid indices.
+
+## Check restored weights
+
+Evaluate a fixed token sequence before saving and after reloading in evaluation mode.
+
+Compare logits within a stated tolerance on the same device. Sampling adds noise to this comparison.
