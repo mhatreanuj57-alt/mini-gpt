@@ -17,3 +17,9 @@ The token should match the largest logit regardless of positive temperature.
 Request a short continuation and count generated token IDs separately from the prompt.
 
 Account for any early stopping condition before reporting a length mismatch.
+
+## Inspect repetitive output
+
+Count repeated four-character spans in equal-length continuations from two checkpoints.
+
+Use identical sampling parameters to isolate training changes from decoding changes.
