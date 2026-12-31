@@ -17,3 +17,9 @@ Compare code points before and after decoding to catch lost combining marks.
 Insert one character outside the saved vocabulary into a known prompt.
 
 Record whether the tokenizer rejects or substitutes it. Verify it never selects an unrelated valid character silently.
+
+## Confirm context size
+
+Compare the saved model configuration against the positional embedding length.
+
+Use a prompt spanning that boundary to confirm generation handles long context without invalid indices.
