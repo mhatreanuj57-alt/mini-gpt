@@ -11,3 +11,9 @@ A mismatch indicates incompatible artifacts. Use the vocabulary written with thi
 Encode and decode a short Devanagari phrase composed of known training characters.
 
 Compare code points before and after decoding to catch lost combining marks.
+
+## Check unseen characters
+
+Insert one character outside the saved vocabulary into a known prompt.
+
+Record whether the tokenizer rejects or substitutes it. Verify it never selects an unrelated valid character silently.
